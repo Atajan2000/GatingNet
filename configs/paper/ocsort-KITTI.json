@@ -1,0 +1,17 @@
+{
+  "gate": {
+    "mode": "hard",
+    "threshold": -1.0,
+    "margin_weight": -0.1,
+    "rescue_iou": 0.0,
+    "rescue_best": true
+  },
+  "tracker": {
+    "track_thresh": 0.5,
+    "iou_thresh": 0.2,
+    "inertia": 0.05,
+    "delta_t": 3,
+    "use_byte": true,
+    "asso": "iou"
+  }
+}

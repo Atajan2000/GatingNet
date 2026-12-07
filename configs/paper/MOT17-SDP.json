@@ -1,0 +1,13 @@
+{
+  "train_sequences": [
+    "MOT17-02-SDP",
+    "MOT17-11-SDP",
+    "MOT17-13-SDP"
+  ],
+  "val_sequences": [
+    "MOT17-04-SDP",
+    "MOT17-05-SDP",
+    "MOT17-09-SDP",
+    "MOT17-10-SDP"
+  ]
+}

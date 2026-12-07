@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this artifact, cite the accompanying manuscript."
+title: "GatingNet: Learned Probabilistic Pre-Association Gating for Multi-Object Tracking"
+type: software
+authors:
+  - given-names: Atajan
+    family-names: Garayev
+  - given-names: Hao
+    family-names: Zhu
+  - given-names: Hu
+    family-names: Xue
+  - given-names: Haoming
+    family-names: Li

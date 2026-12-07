@@ -1,0 +1,27 @@
+{
+  "train_sequences": [
+    "KITTI-0001",
+    "KITTI-0003",
+    "KITTI-0008",
+    "KITTI-0010",
+    "KITTI-0012",
+    "KITTI-0013",
+    "KITTI-0014",
+    "KITTI-0015",
+    "KITTI-0016",
+    "KITTI-0017"
+  ],
+  "val_sequences": [
+    "KITTI-0000",
+    "KITTI-0002",
+    "KITTI-0004",
+    "KITTI-0005",
+    "KITTI-0006",
+    "KITTI-0007",
+    "KITTI-0009",
+    "KITTI-0011",
+    "KITTI-0018",
+    "KITTI-0019",
+    "KITTI-0020"
+  ]
+}
